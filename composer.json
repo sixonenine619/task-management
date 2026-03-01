@@ -1,0 +1,16 @@
+{
+    "name": "tarir/emails",
+    "description": "trying to get passwords",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Tarir\\Emails\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "tarir"
+        }
+    ],
+    "require": {}
+}
